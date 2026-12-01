@@ -1,0 +1,4 @@
+﻿1>------ Build started: Project: StudentToolkit, Configuration: Debug Win32 ------
+1>  StudentToolkit.cpp
+1>  StudentToolkit.vcxproj -> c:\users\alshuruq company\documents\visual studio 2010\Projects\StudentToolkit\Debug\StudentToolkit.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
